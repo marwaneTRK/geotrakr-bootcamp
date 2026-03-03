@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeoTrakr // Orange Digital Center</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <!-- 1. Leaflet CSS (Page 5 Requirement) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""/>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- 2. Leaflet JS (Page 5 Requirement) -->
+    <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""></script>
+    
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <!-- Sidebar - Left Side -->
+    <nav class="sidebar">
+        <h1 class="logo">GeoTrakr 📍</h1>
+
+        <ul class="activities">
+            <!-- Input Form (Hidden by default - Page 2) -->
+            <form class="form hidden">
+                <div class="form__row">
+                    <label class="form__label">Type</label>
+                    <select class="form__input form__input--type">
+                        <option value="running">Course à pied</option>
+                        <option value="cycling">Vélo</option>
+                    </select>
+                </div>
+                <div class="form__row">
+                    <label class="form__label">Distance</label>
+                    <input class="form__input form__input--distance" placeholder="km">
+                </div>
+                <div class="form__row">
+                    <label class="form__label">Durée</label>
+                    <input class="form__input form__input--duration" placeholder="min">
+                </div>
+                <!-- Cadence for Running -->
+                <div class="form__row">
+                    <label class="form__label">Cadence</label>
+                    <input class="form__input form__input--cadence" placeholder="pas/min">
+                </div>
+                <!-- Elevation for Cycling (Hidden initially) -->
+                <div class="form__row form__row--hidden">
+                    <label class="form__label">Dénivelé</label>
+                    <input class="form__input form__input--elevation" placeholder="mètres">
+                </div>
+                <button class="form__btn">OK</button>
+            </form>
+
+            <!-- Workout list will be injected here -->
+        </ul>
+
+        <footer class="copyright">
+            &copy; <strong>Orange Digital Center</strong> Maroc<br>
+            Bootcamp Full Stack - Projet GeoTrakr
+        </footer>
+    </nav>
+
+    <!-- Map Container - Right Side (Page 6 Requirement) -->
+    <div id="map"></div>
+</body>
+</html>
